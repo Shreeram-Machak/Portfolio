@@ -37,7 +37,7 @@ const About = () => {
   ];
 
   return (
-    <section id="about" className="relative py-16 sm:py-20 px-4 overflow-hidden">
+    <section id="about" className="relative overflow-hidden px-4 py-14 sm:py-20">
       {/* Decorative Background */}
       <div className="absolute inset-0 -z-10 overflow-hidden">
         <div
@@ -55,7 +55,7 @@ const About = () => {
 
       <div className="max-w-7xl mx-auto">
         {/* Heading */}
-        <div className="text-center mb-14 sm:mb-16 animate-fade-in">
+        <div className="mb-12 text-center animate-fade-in sm:mb-16">
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 backdrop-blur-sm rounded-full text-primary text-xs sm:text-sm font-medium mb-3">
             <Sparkles className="w-4 h-4" />
             <span>About Me</span>
@@ -68,38 +68,38 @@ const About = () => {
           <div className="w-24 sm:w-28 h-1 bg-gradient-to-r from-primary via-secondary to-accent mx-auto rounded-full"></div>
         </div>
 
-        <div className="grid gap-10 lg:grid-cols-[1.3fr_0.9fr] items-start">
+        <div className="grid items-start gap-6 lg:grid-cols-[1.3fr_0.9fr] lg:gap-10">
           {/* Main story */}
-          <div className="space-y-8">
-            <div className="relative bg-card/50 backdrop-blur-sm rounded-3xl p-6 sm:p-8 md:p-10 shadow-soft border border-border/50 hover:shadow-glow transition-smooth animate-slide-up">
-              <div className="absolute -top-4 -left-4 w-14 sm:w-16 md:w-20 h-14 sm:h-16 md:h-20 gradient-primary rounded-2xl flex items-center justify-center rotate-12 shadow-glow">
+          <div className="space-y-6 sm:space-y-8">
+            <div className="relative rounded-3xl border border-border/50 bg-card/50 p-5 shadow-soft backdrop-blur-sm transition-smooth hover:shadow-glow animate-slide-up sm:p-8 md:p-10">
+              <div className="absolute -left-3 -top-3 flex h-12 w-12 rotate-12 items-center justify-center rounded-2xl shadow-glow gradient-primary sm:-left-4 sm:-top-4 sm:h-16 sm:w-16 md:h-20 md:w-20">
                 <Quote className="text-white" size={26} />
               </div>
 
-              <div className="space-y-6 pt-4">
-                <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
+              <div className="space-y-5 pt-5 sm:space-y-6">
+                <p className="text-sm leading-relaxed text-muted-foreground sm:text-lg">
                   Hi, I'm <span className="text-primary font-semibold">Shreeram Machak</span>, a final-year Computer Science and Engineering student specializing in AI & ML. I build intelligent systems, scalable web apps, and polished user experiences that solve real problems.
                 </p>
 
-                <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
+                <p className="text-sm leading-relaxed text-muted-foreground sm:text-lg">
                   I bring strong fundamentals in algorithms, machine learning, and full-stack development. My focus is on delivering robust, maintainable solutions powered by AI, with clean code and thoughtful design.
                 </p>
 
-                <div className="grid grid-cols-2 gap-4">
+                <div className="grid grid-cols-2 gap-3 sm:gap-4">
                   {stats.map((stat) => (
-                    <div key={stat.label} className="rounded-3xl border border-border/70 bg-muted/60 p-4 text-center">
-                      <div className="text-2xl sm:text-3xl font-bold text-primary">{stat.value}</div>
-                      <div className="text-xs sm:text-sm text-muted-foreground uppercase tracking-[0.2em] mt-1">
+                    <div key={stat.label} className="rounded-2xl border border-border/70 bg-muted/60 p-3 text-center sm:rounded-3xl sm:p-4">
+                      <div className="text-xl font-bold text-primary sm:text-3xl">{stat.value}</div>
+                      <div className="mt-1 text-[10px] uppercase leading-tight tracking-[0.14em] text-muted-foreground sm:text-sm sm:tracking-[0.2em]">
                         {stat.label}
                       </div>
                     </div>
                   ))}
                 </div>
 
-                <div className="flex flex-wrap gap-4">
+                <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
                   <Button
                     size="lg"
-                    className="text-white border-0 shadow-glow hover:scale-105 transition-smooth"
+                    className="w-full border-0 text-white shadow-glow transition-smooth hover:scale-105 sm:w-auto"
                     onClick={() => document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" })}
                   >
                     View Projects
@@ -107,7 +107,7 @@ const About = () => {
                   <Button
                     size="lg"
                     variant="outline"
-                    className="border-2 hover:bg-primary hover:text-white transition-smooth"
+                    className="w-full border-2 transition-smooth hover:bg-primary hover:text-white sm:w-auto"
                     onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
                   >
                     Contact Me
@@ -116,13 +116,13 @@ const About = () => {
               </div>
             </div>
 
-            <div className="bg-gradient-to-br from-primary/10 via-secondary/10 to-accent/10 rounded-3xl p-8 sm:p-10 backdrop-blur-sm border border-border/50 shadow-soft animate-slide-up">
+            <div className="rounded-3xl border border-border/50 bg-gradient-to-br from-primary/10 via-secondary/10 to-accent/10 p-6 shadow-soft backdrop-blur-sm animate-slide-up sm:p-10">
               <div className="text-center relative">
                 <div className="absolute -top-6 left-1/2 -translate-x-1/2 w-10 sm:w-12 h-10 sm:h-12 gradient-secondary rounded-full flex items-center justify-center shadow-glow">
                   <Sparkles className="text-white animate-pulse" size={20} />
                 </div>
 
-                <blockquote className="text-lg sm:text-xl md:text-2xl font-light italic text-foreground pt-4">
+                <blockquote className="pt-4 text-base font-light italic text-foreground sm:text-xl md:text-2xl">
                   "Every line of code and every frame I dream of tells a story."
                 </blockquote>
               </div>
@@ -131,20 +131,20 @@ const About = () => {
 
           {/* Traits panel */}
           <div className="space-y-6">
-            <div className="bg-card/50 backdrop-blur-sm rounded-3xl p-6 sm:p-8 shadow-soft border border-border/50 animate-slide-up hover:shadow-glow transition-smooth">
+            <div className="rounded-3xl border border-border/50 bg-card/50 p-5 shadow-soft backdrop-blur-sm transition-smooth hover:shadow-glow animate-slide-up sm:p-8">
               <h3 className="text-xl sm:text-2xl font-bold mb-4">What I Bring</h3>
               <p className="text-sm sm:text-base text-muted-foreground leading-relaxed mb-6">
                 I combine analytical thinking with creative execution to build AI-powered applications, deploy production-ready systems, and help teams move faster.
               </p>
               <div className="grid gap-4">
                 {traits.map((trait) => (
-                  <div key={trait.title} className="group relative overflow-hidden rounded-3xl border border-border/60 bg-card/80 p-5 transition-smooth hover:border-primary/50 hover:bg-primary/5">
+                  <div key={trait.title} className="group relative overflow-hidden rounded-2xl border border-border/60 bg-card/80 p-4 transition-smooth hover:border-primary/50 hover:bg-primary/5 sm:rounded-3xl sm:p-5">
                     <div className={`absolute inset-0 bg-gradient-to-br ${trait.gradient} opacity-0 group-hover:opacity-10 transition-smooth`}></div>
-                    <div className="relative z-10 flex items-start gap-4">
-                      <div className={`w-12 h-12 rounded-2xl bg-gradient-to-br ${trait.gradient} flex items-center justify-center shadow-soft`}>
+                    <div className="relative z-10 flex items-start gap-3 sm:gap-4">
+                      <div className={`flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br ${trait.gradient} shadow-soft sm:h-12 sm:w-12`}>
                         <trait.icon className="text-white" size={20} />
                       </div>
-                      <div>
+                      <div className="min-w-0">
                         <h4 className="text-base sm:text-lg font-semibold">{trait.title}</h4>
                         <p className="text-sm text-muted-foreground leading-relaxed mt-1">{trait.description}</p>
                       </div>

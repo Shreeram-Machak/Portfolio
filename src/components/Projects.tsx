@@ -68,7 +68,7 @@ const Projects = () => {
   ];
 
   return (
-    <section id="projects" className="relative py-16 px-4 bg-muted/30 overflow-hidden">
+    <section id="projects" className="relative overflow-hidden bg-muted/30 px-4 py-14 sm:py-16">
 
       {/* Background */}
       <div className="absolute inset-0 -z-10">
@@ -87,13 +87,13 @@ const Projects = () => {
       <div className="max-w-6xl mx-auto">
 
         {/* Header */}
-        <div className="text-center mb-14 animate-fade-in">
+        <div className="mb-12 text-center animate-fade-in sm:mb-14">
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 text-primary rounded-full text-sm mb-4">
             <GitBranch className="w-4 h-4" />
             <span>My Work</span>
           </div>
 
-          <h2 className="text-4xl md:text-5xl font-bold">
+          <h2 className="text-3xl font-bold sm:text-4xl md:text-5xl">
             Featured <span className="gradient-primary bg-clip-text">Projects</span>
           </h2>
 
@@ -101,12 +101,12 @@ const Projects = () => {
         </div>
 
         {/* Cards Grid */}
-        <div className="space-y-8 max-w-5xl mx-auto">
+        <div className="mx-auto max-w-5xl space-y-5 sm:space-y-8">
 
           {projects.map((project, index) => (
             <div
               key={project.title}
-              className="group bg-card/60 backdrop-blur-xl rounded-2xl p-6 shadow-soft border border-border/50 hover:shadow-glow hover:-translate-y-2 transition-smooth relative overflow-hidden animate-slide-up"
+              className="group relative overflow-hidden rounded-2xl border border-border/50 bg-card/60 p-4 shadow-soft backdrop-blur-xl transition-smooth hover:-translate-y-2 hover:shadow-glow animate-slide-up sm:p-6"
               style={{ animationDelay: `${index * 0.15}s` }}
             >
               {/* Hover Gradient */}
@@ -115,17 +115,17 @@ const Projects = () => {
               ></div>
 
               {/* ✔ TOP: ICON + TITLE SIDE BY SIDE */}
-              <div className="flex items-start gap-4 mb-3">
+              <div className="mb-3 flex items-start gap-3 sm:gap-4">
                 {/* ICON */}
                 <div
-                  className={`w-16 h-16 bg-gradient-to-br ${project.gradient} rounded-2xl flex items-center justify-center shadow-glow group-hover:scale-110 group-hover:rotate-3 transition-smooth flex-shrink-0`}
+                  className={`flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br ${project.gradient} shadow-glow transition-smooth group-hover:scale-110 group-hover:rotate-3 sm:h-16 sm:w-16`}
                 >
-                  <project.icon size={32} className="text-white" />
+                  <project.icon className="h-6 w-6 text-white sm:h-8 sm:w-8" />
                 </div>
 
                 {/* TITLE + STATUS + DATE */}
-                <div className="flex-1">
-                  <h3 className="text-xl sm:text-2xl font-bold leading-tight group-hover:text-primary transition-smooth">
+                <div className="min-w-0 flex-1">
+                  <h3 className="text-lg font-bold leading-tight transition-smooth group-hover:text-primary sm:text-2xl">
                     {project.title}
                   </h3>
 
@@ -142,7 +142,7 @@ const Projects = () => {
               </div>
 
               {/* DESCRIPTION */}
-              <p className="text-muted-foreground text-sm leading-relaxed mb-3">
+              <p className="mb-3 text-sm leading-relaxed text-muted-foreground">
                 {project.description}
               </p>
 
@@ -151,7 +151,7 @@ const Projects = () => {
                 {project.highlights.map((h) => (
                   <span
                     key={h}
-                    className="px-2.5 py-1 bg-primary/5 border border-primary/20 rounded-full text-xs font-medium"
+                    className="max-w-full rounded-full border border-primary/20 bg-primary/5 px-2.5 py-1 text-xs font-medium leading-relaxed"
                   >
                     ✓ {h}
                   </span>
@@ -171,7 +171,7 @@ const Projects = () => {
               </div>
 
               {/* BUTTON */}
-              <Button variant="outline" className="group/btn mt-1 border-primary/30 hover:border-primary hover:bg-primary/5 hover:text-primary">
+              <Button variant="outline" className="mt-1 w-full border-primary/30 hover:border-primary hover:bg-primary/5 hover:text-primary sm:w-auto group/btn">
                 View Details
                 <ExternalLink size={16} className="ml-2 group-hover/btn:translate-x-1 transition-smooth" />
               </Button>

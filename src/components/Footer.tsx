@@ -30,10 +30,10 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="bg-card border-t border-border py-12 px-4">
+    <footer className="border-t border-border bg-card px-4 py-10 sm:py-12">
 
       <div className="container mx-auto">
-        <div className="grid md:grid-cols-3 gap-8 mb-8">
+        <div className="mb-8 grid gap-8 text-center md:grid-cols-3 md:text-left">
           {/* Brand Section */}
           <div>
             <h3 className="text-2xl font-bold bg-clip-text mb-4">
@@ -42,7 +42,7 @@ const Footer = () => {
             <p className="text-muted-foreground mb-4">
               Aspiring Software Engineer specializing in AI & ML, passionate about creating innovative solutions.
             </p>
-            <div className="flex gap-4">
+            <div className="flex justify-center gap-4 md:justify-start">
               {socialLinks.map((link) => (
                 <a
                   key={link.label}
@@ -85,7 +85,7 @@ const Footer = () => {
                   shrirammachak77@gmail.com
                 </a>
               </p>
-              <p className="text-sm mt-4 italic">
+              <p className="mt-4 text-sm italic">
                 "Every line of code and every frame I dream of tells a story."
               </p>
             </div>
@@ -94,7 +94,7 @@ const Footer = () => {
 
         {/* Bottom Bar */}
         <div className="border-t border-border pt-8 text-center text-muted-foreground">
-          <p className="flex items-center justify-center gap-2">
+          <p className="flex flex-wrap items-center justify-center gap-2">
             Made with <Heart className="text-primary" size={16} fill="currentColor" /> by Shreeram Machak
           </p>
           <p className="text-sm mt-2">

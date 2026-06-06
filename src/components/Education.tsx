@@ -53,7 +53,7 @@ const Education = () => {
   };
 
   return (
-    <section id="education" className="relative py-16 sm:py-20 px-4 bg-muted/30 overflow-hidden">
+    <section id="education" className="relative overflow-hidden bg-muted/30 px-4 py-14 sm:py-20">
 
       {/* Background Decorations */}
       <div className="absolute inset-0 -z-10 overflow-hidden">
@@ -64,7 +64,7 @@ const Education = () => {
       <div className="max-w-7xl mx-auto">
 
         {/* Header */}
-        <div className="text-center mb-14 sm:mb-16 animate-fade-in">
+        <div className="mb-12 text-center animate-fade-in sm:mb-16">
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 backdrop-blur-sm rounded-full text-primary text-xs sm:text-sm font-medium mb-4">
             <GraduationCap className="w-4 h-4" />
             <span>Educational Background</span>
@@ -78,15 +78,15 @@ const Education = () => {
         </div>
 
         {/* Timeline container */}
-        <div className="max-w-4xl mx-auto relative">
+        <div className="relative mx-auto max-w-4xl">
 
           {/* Timeline line */}
-          <div className="absolute left-6 sm:left-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-primary via-secondary to-accent rounded-full shadow-glow"></div>
+          <div className="absolute bottom-0 left-3 top-0 w-1 rounded-full bg-gradient-to-b from-primary via-secondary to-accent shadow-glow sm:left-1/2"></div>
 
           {education.map((edu, index) => (
             <div
               key={index}
-              className={`relative mb-16 last:mb-0 animate-slide-up`}
+              className="relative mb-10 last:mb-0 animate-slide-up sm:mb-16"
               style={{ animationDelay: `${index * 0.2}s` }}
             >
               <a
@@ -99,17 +99,17 @@ const Education = () => {
                   hover:shadow-glow hover:-translate-y-1 cursor-pointer
 
                   /* MOBILE (cards full width) */
-                  ml-12 pl-4 pr-4 max-w-full
+                  ml-8 max-w-[calc(100%-2rem)] p-4
 
                   /* DESKTOP (zigzag) */
-                  sm:ml-0
-                  ${index % 2 === 0 ? "sm:pr-1/2 sm:text-right" : "sm:pl-1/2 sm:ml-auto"}
+                  sm:ml-0 sm:max-w-[calc(50%-2rem)] sm:p-8
+                  ${index % 2 === 0 ? "sm:mr-auto sm:text-right" : "sm:ml-auto"}
                 `}
               >
                 {/* Timeline dot */}
                 <div
                   className={`
-                    absolute left-6 sm:left-1/2 top-10 w-6 h-6 rounded-full 
+                    absolute -left-8 top-8 h-5 w-5 rounded-full sm:left-1/2 sm:top-10 sm:h-6 sm:w-6
                     bg-gradient-to-br ${colorMap[edu.color]}
                     transform -translate-x-1/2 ring-4 ring-background shadow-glow
                     group-hover:scale-125 transition-smooth
@@ -119,12 +119,12 @@ const Education = () => {
                 </div>
 
                 {/* Content */}
-                <div className={`flex flex-col sm:flex-row items-start gap-6 ${index % 2 === 0 ? "sm:flex-row-reverse" : ""}`}>
+                <div className={`flex flex-col items-start gap-4 sm:flex-row sm:gap-6 ${index % 2 === 0 ? "sm:flex-row-reverse" : ""}`}>
                   
                   {/* Icon */}
                   <div
                     className={`
-                      relative w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center
+                      relative flex h-12 w-12 items-center justify-center rounded-2xl sm:h-16 sm:w-16
                       shadow-soft group-hover:scale-110 group-hover:rotate-3 transition-smooth
                       bg-gradient-to-br ${colorMap[edu.color]}
                     `}
@@ -134,16 +134,16 @@ const Education = () => {
                   </div>
 
                   {/* Text */}
-                  <div className="flex-1 space-y-3">
+                  <div className="min-w-0 flex-1 space-y-3">
                     <div className={`inline-block px-3 py-1 rounded-full text-xs font-semibold ${badgeClassMap[edu.color]}`}>
                       {edu.current ? "Current Degree" : "Completed"}
                     </div>
 
-                    <h3 className="text-lg sm:text-xl font-bold group-hover:text-primary transition-smooth">
+                    <h3 className="text-base font-bold transition-smooth group-hover:text-primary sm:text-xl">
                       {edu.degree}
                     </h3>
 
-                    <p className="text-muted-foreground font-medium">{edu.institution}</p>
+                    <p className="text-sm font-medium text-muted-foreground sm:text-base">{edu.institution}</p>
 
                     <p className="text-sm text-muted-foreground leading-relaxed max-w-2xl">
                       {edu.details}

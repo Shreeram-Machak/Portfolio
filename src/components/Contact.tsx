@@ -92,14 +92,14 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="relative py-16 sm:py-20 px-4 overflow-hidden">
+    <section id="contact" className="relative overflow-hidden px-4 py-14 sm:py-20">
       <div className="absolute inset-0 -z-10 overflow-hidden">
         <div className="absolute top-1/3 -left-10 sm:-left-20 w-56 sm:w-80 md:w-96 h-56 sm:h-80 md:h-96 bg-primary/5 rounded-full blur-3xl"></div>
         <div className="absolute bottom-1/3 -right-10 sm:-right-20 w-56 sm:w-80 md:w-96 h-56 sm:h-80 md:h-96 bg-secondary/5 rounded-full blur-3xl"></div>
       </div>
 
       <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-14 sm:mb-16 animate-fade-in">
+        <div className="mb-12 text-center animate-fade-in sm:mb-16">
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 backdrop-blur-sm rounded-full text-primary text-xs sm:text-sm font-medium mb-3">
             <Sparkles className="w-4 h-4" />
             <span>Let&apos;s Connect</span>
@@ -114,9 +114,9 @@ const Contact = () => {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-[1.4fr_1fr] gap-10 items-start">
-          <div className="bg-card/70 backdrop-blur-sm rounded-3xl p-8 shadow-soft border border-border/50">
-            <h3 className="text-2xl font-semibold mb-4">Contact Details</h3>
+        <div className="grid items-start gap-6 lg:grid-cols-[1.4fr_1fr] lg:gap-10">
+          <div className="rounded-3xl border border-border/50 bg-card/70 p-5 shadow-soft backdrop-blur-sm sm:p-8">
+            <h3 className="mb-4 text-xl font-semibold sm:text-2xl">Contact Details</h3>
             <p className="text-muted-foreground mb-6">
               Reach out directly through any of the contacts below, or send a message using the form.
             </p>
@@ -129,20 +129,20 @@ const Contact = () => {
                     key={method.title}
                     href={method.href}
                     aria-label={`Open ${method.title}`}
-                    className="flex items-center justify-between gap-3 rounded-2xl border border-border/50 bg-muted/50 px-4 py-4 text-base text-foreground transition hover:border-primary hover:bg-primary/5"
+                    className="flex min-w-0 items-center justify-between gap-3 rounded-2xl border border-border/50 bg-muted/50 px-3 py-4 text-base text-foreground transition hover:border-primary hover:bg-primary/5 sm:px-4"
                     target={method.external ? "_blank" : undefined}
                     rel={method.external ? "noopener noreferrer" : undefined}
                   >
-                    <div className="flex items-center gap-3">
-                      <span className="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-primary/10 text-primary">
+                    <div className="flex min-w-0 items-center gap-3">
+                      <span className="inline-flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-2xl bg-primary/10 text-primary">
                         <Icon className="h-5 w-5" />
                       </span>
-                      <div>
+                      <div className="min-w-0">
                         <p className="font-medium text-base">{method.title}</p>
-                        <p className="text-sm text-muted-foreground">{method.label}</p>
+                        <p className="break-all text-xs text-muted-foreground sm:text-sm">{method.label}</p>
                       </div>
                     </div>
-                    <span className="text-primary font-semibold text-sm">Open</span>
+                    <span className="flex-shrink-0 text-sm font-semibold text-primary">Open</span>
                   </a>
                 );
               })}
@@ -164,7 +164,7 @@ const Contact = () => {
             </div>
           </div>
 
-          <form ref={formRef} onSubmit={handleSubmit} className="bg-card/70 backdrop-blur-sm rounded-3xl p-8 shadow-soft border border-border/50 space-y-6">
+          <form ref={formRef} onSubmit={handleSubmit} className="space-y-5 rounded-3xl border border-border/50 bg-card/70 p-5 shadow-soft backdrop-blur-sm sm:space-y-6 sm:p-8">
             <div>
               <label htmlFor="name" className="block text-sm font-medium text-muted-foreground mb-2">
                 Name

@@ -39,7 +39,7 @@ const Navbar = () => {
         isScrolled ? "bg-background/80 backdrop-blur-lg shadow-soft" : "bg-transparent"
       }`}
     >
-      <div className="container mx-auto px-4 py-4">
+      <div className="container mx-auto px-4 py-3 sm:py-4">
         <div className="flex items-center justify-between">
           {/* Logo */}
           <a href="#home" className="text-2xl font-bold bg-clip-text">
@@ -67,8 +67,10 @@ const Navbar = () => {
 
           {/* Mobile Menu Button */}
           <button
-            className="md:hidden text-foreground"
+            className="md:hidden inline-flex h-10 w-10 items-center justify-center rounded-xl border border-border/60 bg-background/80 text-foreground shadow-soft"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+            aria-label={isMobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+            aria-expanded={isMobileMenuOpen}
           >
             {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
@@ -76,13 +78,13 @@ const Navbar = () => {
 
         {/* Mobile Navigation */}
         {isMobileMenuOpen && (
-          <div className="md:hidden mt-4 pb-4 animate-fade-in">
-            <div className="flex flex-col gap-4">
+          <div className="md:hidden mt-3 rounded-2xl border border-border/60 bg-background/95 p-3 shadow-soft backdrop-blur-xl animate-fade-in">
+            <div className="flex flex-col gap-1">
               {navLinks.map((link) => (
                 <a
                   key={link.name}
                   href={link.href}
-                  className="text-sm font-medium text-foreground/80 hover:text-primary transition-smooth py-2"
+                  className="rounded-xl px-3 py-3 text-sm font-medium text-foreground/80 transition-smooth hover:bg-primary/5 hover:text-primary"
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
                   {link.name}
@@ -90,7 +92,7 @@ const Navbar = () => {
               ))}
               <Button
                 onClick={scrollToFooter}
-                className="gradient-primary text-white border-0 w-full"
+                className="mt-2 w-full border-0 text-white gradient-primary"
               >
                 Get in Touch
               </Button>

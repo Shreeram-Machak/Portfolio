@@ -55,7 +55,7 @@ const Services = () => {
   ];
 
   return (
-    <section id="services" className="relative py-16 sm:py-20 px-4 overflow-hidden bg-gradient-to-br from-background via-muted/80 to-background">
+    <section id="services" className="relative overflow-hidden bg-gradient-to-br from-background via-muted/80 to-background px-4 py-14 sm:py-20">
 
       {/* Background glows */}
       <div className="absolute inset-0 -z-10 overflow-hidden">
@@ -96,17 +96,17 @@ const Services = () => {
         </div>
 
         {/* Services Grid */}
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="mx-auto grid max-w-6xl grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
 
           {services.map((service, index) => (
             <div
               key={service.title}
-              className="group relative bg-card/60 backdrop-blur-xl rounded-3xl 
-                         p-6 sm:p-7 shadow-soft hover:shadow-glow hover:-translate-y-3 
+              className="group relative bg-card/60 backdrop-blur-xl rounded-2xl sm:rounded-3xl
+                         p-4 sm:p-7 shadow-soft hover:shadow-glow hover:-translate-y-3 
                          transition-smooth animate-slide-up border border-border/50 overflow-hidden"
               style={{ animationDelay: `${index * 0.1}s` }}
             >
-              <div className="absolute top-5 right-5 rounded-full bg-white/10 text-[11px] font-semibold uppercase tracking-[0.2em] text-foreground border border-white/10 px-3 py-1 backdrop-blur-sm shadow-sm">
+              <div className="absolute right-4 top-4 rounded-full border border-white/10 bg-white/10 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-foreground shadow-sm backdrop-blur-sm sm:right-5 sm:top-5 sm:px-3 sm:text-[11px] sm:tracking-[0.2em]">
                 {service.badge}
               </div>
               <div className="absolute top-0 left-0 w-20 h-20 bg-white/5 rounded-full blur-2xl opacity-40 animate-[float_6s_ease-in-out_infinite]" />
@@ -116,25 +116,25 @@ const Services = () => {
                               group-hover:opacity-5 transition-smooth`}></div>
 
               {/* Horizontal Layout (Icon LEFT, Text RIGHT) */}
-              <div className="relative z-10 flex gap-4">
+              <div className="relative z-10 flex gap-3 pt-8 sm:gap-4 sm:pt-0">
 
                 {/* ICON */}
                 <div
-                  className={`w-16 h-16 bg-gradient-to-br ${service.gradient} 
+                  className={`h-12 w-12 bg-gradient-to-br ${service.gradient} sm:h-16 sm:w-16
                               rounded-2xl flex items-center justify-center flex-shrink-0 
                               shadow-soft group-hover:scale-110 group-hover:rotate-6 transition-smooth`}
                 >
-                  <service.icon className="text-white" size={30} />
+                  <service.icon className="h-6 w-6 text-white sm:h-8 sm:w-8" />
                 </div>
 
                 {/* TEXT CONTENT */}
-                <div className="flex-1">
+                <div className="min-w-0 flex-1">
 
-                  <h3 className="text-lg sm:text-xl font-bold mb-2 group-hover:text-primary transition-smooth">
+                  <h3 className="mb-2 text-base font-bold transition-smooth group-hover:text-primary sm:text-xl">
                     {service.title}
                   </h3>
 
-                  <p className="text-muted-foreground text-sm sm:text-base leading-relaxed mb-3">
+                  <p className="mb-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
                     {service.description}
                   </p>
 

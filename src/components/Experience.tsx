@@ -2,7 +2,7 @@ import { Briefcase, Calendar, User, CheckCircle2, Clock, Target, Sparkles } from
 
 const Experience = () => {
   return (
-    <section id="experience" className="relative py-16 sm:py-20 px-4 overflow-hidden">
+    <section id="experience" className="relative overflow-hidden px-4 py-14 sm:py-20">
 
       {/* Background Elements */}
       <div className="absolute inset-0 -z-10 overflow-hidden">
@@ -30,7 +30,7 @@ const Experience = () => {
         <div className="max-w-4xl mx-auto">
 
           {/* MAIN EXPERIENCE CARD */}
-          <div className="group relative bg-card/50 backdrop-blur-sm rounded-3xl p-6 sm:p-8 md:p-10 
+          <div className="group relative bg-card/50 backdrop-blur-sm rounded-3xl p-5 sm:p-8 md:p-10 
                           shadow-soft hover:shadow-glow transition-smooth animate-slide-up 
                           border border-border/50 overflow-hidden">
 
@@ -41,31 +41,31 @@ const Experience = () => {
             <div className="relative z-10">
 
               {/* LOGO + TEXT ALWAYS SIDE BY SIDE */}
-              <div className="flex flex-row items-start gap-4 sm:gap-6 mb-8">
+              <div className="mb-6 flex flex-row items-start gap-3 sm:mb-8 sm:gap-6">
 
                 {/* Logo Block */}
-                <div className="relative w-16 h-16 sm:w-20 sm:h-20 gradient-primary rounded-2xl 
+                <div className="relative h-12 w-12 sm:w-20 sm:h-20 gradient-primary rounded-2xl 
                                 flex items-center justify-center flex-shrink-0 shadow-glow
                                 group-hover:scale-110 group-hover:rotate-3 transition-smooth">
-                  <Briefcase className="text-white" size={32} />
+                  <Briefcase className="h-6 w-6 text-white sm:h-8 sm:w-8" />
                   <div className="absolute inset-0 rounded-2xl bg-white/20 opacity-0 
                                   group-hover:opacity-100 transition-smooth"></div>
                 </div>
 
                 {/* Text Block */}
-                <div className="flex-1">
+                <div className="min-w-0 flex-1">
                   <div className="inline-block px-3 py-1 bg-primary/10 text-primary rounded-full 
                                   text-xs sm:text-sm font-semibold mb-3">
                     Internship
                   </div>
 
-                  <h3 className="text-xl sm:text-2xl md:text-3xl font-bold group-hover:text-primary 
+                  <h3 className="text-lg sm:text-2xl md:text-3xl font-bold group-hover:text-primary 
                                 transition-smooth mb-2">
                     Full Stack Development Intern
                   </h3>
 
                   {/* Company Name */}
-                  <p className="text-base sm:text-lg font-semibold mb-3">
+                  <p className="mb-3 text-sm font-semibold sm:text-lg">
                     <a
                       href="https://www.spherenex.com/"
                       target="_blank"
@@ -77,13 +77,13 @@ const Experience = () => {
                   </p>
 
                   {/* Time + Mentor */}
-                  <div className="flex flex-wrap items-center gap-3 text-muted-foreground text-sm">
-                    <span className="flex items-center gap-2 px-3 py-1 bg-muted/50 rounded-full">
+                  <div className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground sm:gap-3 sm:text-sm">
+                    <span className="flex items-center gap-2 rounded-full bg-muted/50 px-3 py-1">
                       <Calendar size={16} className="text-primary" />
                       <span className="font-medium">Feb 2026 - June 2026</span>
                     </span>
 
-                    <span className="flex items-center gap-2 px-3 py-1 bg-muted/50 rounded-full">
+                    <span className="flex items-center gap-2 rounded-full bg-muted/50 px-3 py-1">
                       <User size={16} className="text-primary" />
                       <span className="font-medium">
                         Mrs. Shushma (Training Engineer)
@@ -96,20 +96,20 @@ const Experience = () => {
 
               {/* PROJECT HIGHLIGHT */}
               <div className="relative bg-gradient-to-r from-primary/10 to-secondary/10 rounded-2xl 
-                              p-5 sm:p-6 mb-6 border border-primary/20">
-                <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 sm:w-14 sm:h-14 gradient-secondary rounded-xl 
+                              p-4 sm:p-6 mb-6 border border-primary/20">
+                <div className="flex items-start gap-3 sm:gap-4">
+                  <div className="w-10 h-10 sm:w-14 sm:h-14 gradient-secondary rounded-xl 
                                   flex items-center justify-center flex-shrink-0">
-                    <Target className="text-white" size={24} />
+                    <Target className="h-5 w-5 text-white sm:h-6 sm:w-6" />
                   </div>
 
-                  <div>
-                    <h4 className="font-bold text-lg mb-2 flex items-center gap-2">
+                  <div className="min-w-0">
+                    <h4 className="mb-2 flex items-start gap-2 text-base font-bold sm:text-lg">
                       Key Project: Smart Retail Inventory Management System (SRIMS)
                       <Sparkles className="text-primary" size={16} />
                     </h4>
 
-                    <p className="text-muted-foreground leading-relaxed">
+                    <p className="text-sm leading-relaxed text-muted-foreground sm:text-base">
                       Developed SRIMS as a full-stack retail inventory solution with real-time stock tracking,
                       invoice generation, role-based Firebase authentication, and Twilio WhatsApp low-stock alerts.
                     </p>
@@ -122,7 +122,7 @@ const Experience = () => {
 
                 {/* Duration Box */}
                 <div className="bg-gradient-to-br from-primary/5 to-secondary/5 rounded-2xl 
-                                p-5 sm:p-6 border border-border/50 hover:border-primary/50 
+                                p-4 sm:p-6 border border-border/50 hover:border-primary/50 
                                 transition-smooth hover:-translate-y-1">
                   <div className="flex items-center gap-3 mb-3">
                     <Clock className="text-primary" size={22} />
@@ -135,7 +135,7 @@ const Experience = () => {
 
                 {/* Technologies Box */}
                 <div className="bg-gradient-to-br from-secondary/5 to-accent/5 rounded-2xl 
-                                p-5 sm:p-6 border border-border/50 hover:border-secondary/50 
+                                p-4 sm:p-6 border border-border/50 hover:border-secondary/50 
                                 transition-smooth hover:-translate-y-1">
                   <div className="flex items-center gap-3 mb-3">
                     <Target className="text-secondary" size={22} />
@@ -161,8 +161,8 @@ const Experience = () => {
               </div>
 
               {/* RESPONSIBILITIES */}
-              <div className="bg-muted/30 rounded-2xl p-5 sm:p-6 border border-border/50">
-                <h5 className="font-bold text-lg mb-4 flex items-center gap-2">
+              <div className="rounded-2xl border border-border/50 bg-muted/30 p-4 sm:p-6">
+                <h5 className="mb-4 flex items-center gap-2 text-base font-bold sm:text-lg">
                   <CheckCircle2 className="text-primary" size={20} />
                   Responsibilities & Learning
                 </h5>

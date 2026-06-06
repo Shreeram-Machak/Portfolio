@@ -47,7 +47,7 @@ const Skills = () => {
   ];
 
   return (
-    <section id="skills" className="relative py-16 sm:py-20 px-4 bg-muted/30 overflow-hidden">
+    <section id="skills" className="relative overflow-hidden bg-muted/30 px-4 py-14 sm:py-20">
 
       {/* Background Glow */}
       <div className="absolute inset-0 -z-10">
@@ -77,12 +77,12 @@ const Skills = () => {
         </div>
 
         {/* Skills Grid */}
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="mx-auto grid max-w-6xl grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
 
           {skillCategories.map((category, index) => (
             <div
               key={category.title}
-              className="group relative bg-card/50 backdrop-blur-sm rounded-3xl p-5 sm:p-6 
+              className="group relative bg-card/50 backdrop-blur-sm rounded-2xl p-4 sm:rounded-3xl sm:p-6 
                          shadow-soft border border-border/50 hover:shadow-glow hover:-translate-y-2 
                          transition-smooth animate-slide-up overflow-hidden"
               style={{ animationDelay: `${index * 0.1}s` }}
@@ -91,11 +91,11 @@ const Skills = () => {
               <div className={`absolute inset-0 bg-gradient-to-br ${category.gradient} opacity-0 
                               group-hover:opacity-5 transition-smooth`}></div>
 
-              <div className="relative z-10 flex gap-4">
+              <div className="relative z-10 flex gap-3 sm:gap-4">
 
                 {/* Icon Block (LEFT SIDE ALWAYS) */}
                 <div
-                  className={`w-14 h-14 bg-gradient-to-br ${category.gradient} 
+                  className={`h-12 w-12 bg-gradient-to-br ${category.gradient} sm:h-14 sm:w-14
                               rounded-2xl flex-shrink-0 flex items-center justify-center shadow-soft
                               group-hover:scale-110 group-hover:rotate-6 transition-smooth`}
                 >
@@ -103,7 +103,7 @@ const Skills = () => {
                 </div>
 
                 {/* Text Block (RIGHT SIDE ALWAYS) */}
-                <div className="flex-1">
+                <div className="min-w-0 flex-1">
                   
                   {/* Level Badge */}
                   <span
@@ -114,7 +114,7 @@ const Skills = () => {
                   </span>
 
                   {/* Title */}
-                  <h3 className="text-lg sm:text-xl font-bold mb-3 group-hover:text-primary transition-smooth">
+                  <h3 className="mb-3 text-base font-bold transition-smooth group-hover:text-primary sm:text-xl">
                     {category.title}
                   </h3>
 
@@ -123,7 +123,7 @@ const Skills = () => {
                     {category.skills.map((skill, skillIndex) => (
                       <span
                         key={skill}
-                        className="px-3 py-2 bg-muted/50 backdrop-blur-sm rounded-lg text-sm font-medium 
+                        className="rounded-lg bg-muted/50 px-2.5 py-2 text-xs font-medium backdrop-blur-sm sm:px-3 sm:text-sm
                                    border border-border/50 hover:bg-gradient-to-r hover:from-primary hover:to-secondary 
                                    hover:text-white hover:border-transparent hover:scale-105 hover:shadow-soft 
                                    transition-smooth cursor-default"

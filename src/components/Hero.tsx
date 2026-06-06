@@ -88,7 +88,7 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center justify-center pt-24 px-4 sm:px-6 lg:px-8 overflow-hidden"
+      className="relative flex min-h-screen items-center justify-center overflow-hidden px-4 pb-12 pt-24 sm:px-6 sm:pb-16 lg:px-8"
     >
       {/* Animated Background Elements */}
       <div className="absolute inset-0 -z-10 overflow-hidden">
@@ -112,20 +112,20 @@ const Hero = () => {
       </div>
 
       <div className="max-w-7xl mx-auto w-full">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16">
           {/* Left Content */}
-          <div className="animate-fade-in space-y-6 text-center lg:text-left relative">
+          <div className="relative order-1 animate-fade-in space-y-5 text-center lg:order-none lg:space-y-6 lg:text-left">
             <div className="absolute inset-0 -z-10 rounded-[2.5rem] bg-gradient-to-br from-primary/10 via-secondary/10 to-accent/10 blur-3xl opacity-90" />
             <div className="absolute top-0 right-0 hidden sm:block w-24 h-24 bg-primary/20 rounded-full blur-3xl" />
             <div className="absolute bottom-0 left-0 hidden sm:block w-28 h-28 bg-accent/20 rounded-full blur-3xl" />
 
-            <div className="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-primary/15 to-secondary/15 backdrop-blur-sm rounded-full text-primary text-sm font-medium border border-primary/20">
-              <Sparkles className="w-4 h-4" />
+            <div className="inline-flex max-w-full items-center gap-2 rounded-full border border-primary/20 bg-gradient-to-r from-primary/15 to-secondary/15 px-3 py-2 text-xs font-medium text-primary backdrop-blur-sm sm:px-4 sm:text-sm">
+              <Sparkles className="h-4 w-4 flex-shrink-0" />
               <span>Available for Opportunities</span>
             </div>
 
             <div>
-              <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold mb-4 leading-tight">
+              <h1 className="mb-4 text-3xl font-bold leading-tight sm:text-4xl md:text-6xl">
                 Hi, I'm{" "}
                 <span className="gradient-primary bg-clip-text inline-block hover:scale-105 transition-smooth cursor-default">
                   Shreeram Machak
@@ -134,7 +134,7 @@ const Hero = () => {
 
               <div className="flex flex-col justify-center lg:justify-start gap-3 mb-6">
                 <div className="h-px w-12 bg-border"></div>
-                <p className="text-lg sm:text-xl md:text-2xl text-foreground font-semibold">
+                <p className="text-base font-semibold text-foreground sm:text-xl md:text-2xl">
                   Full Stack Developer | AI & ML Enthusiast
                 </p>
                 <p className="max-w-2xl text-sm sm:text-base text-muted-foreground">
@@ -162,25 +162,25 @@ const Hero = () => {
             </p>
 
             {/* Stats Cards */}
-            <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-4">
+            <div className="grid grid-cols-3 gap-2 pt-2 sm:gap-4 sm:pt-4">
               {stats.map((stat, index) => (
                 <div
                   key={stat.label}
-                  className="bg-card/50 backdrop-blur-sm rounded-2xl p-4 border border-border/50 hover:border-primary/50 transition-smooth hover:-translate-y-1 shadow-soft text-center"
+                  className="rounded-2xl border border-border/50 bg-card/50 p-3 text-center shadow-soft backdrop-blur-sm transition-smooth hover:-translate-y-1 hover:border-primary/50 sm:p-4"
                   style={{ animationDelay: `${index * 0.1}s` }}
                 >
                   <stat.icon className="text-primary mb-2 mx-auto" size={20} />
-                  <div className="text-xl sm:text-2xl font-bold bg-clip-text">{stat.value}</div>
-                  <div className="text-xs text-muted-foreground">{stat.label}</div>
+                  <div className="bg-clip-text text-lg font-bold sm:text-2xl">{stat.value}</div>
+                  <div className="text-[10px] leading-tight text-muted-foreground sm:text-xs">{stat.label}</div>
                 </div>
               ))}
             </div>
 
             {/* Buttons */}
-            <div className="flex flex-wrap justify-center lg:justify-start gap-4 pt-4">
+            <div className="flex flex-col justify-center gap-3 pt-2 sm:flex-row sm:flex-wrap sm:gap-4 sm:pt-4 lg:justify-start">
               <Button
                 size="lg"
-                className="text-white border-0 shadow-glow hover:scale-105 transition-smooth group"
+                className="w-full border-0 text-white shadow-glow transition-smooth hover:scale-105 sm:w-auto group"
                 onClick={() =>
                   document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" })
                 }
@@ -189,11 +189,11 @@ const Hero = () => {
                 <ArrowRight className="ml-2 group-hover:translate-x-1 transition-smooth" size={20} />
               </Button>
 
-              <a href={resumePDF} download>
+              <a href={resumePDF} download className="w-full sm:w-auto">
                 <Button
                   size="lg"
                   variant="outline"
-                  className="border-2 hover:bg-primary hover:text-white transition-smooth group"
+                  className="w-full border-2 transition-smooth hover:bg-primary hover:text-white sm:w-auto group"
                 >
                   <Download className="mr-2 group-hover:scale-110 transition-smooth" size={20} />
                   Download CV
@@ -202,14 +202,14 @@ const Hero = () => {
             </div>
 
             {/* Quick Contact */}
-            <div className="flex justify-center lg:justify-start items-center gap-3 pt-2">
-              <span className="text-sm text-muted-foreground">Quick contact:</span>
+            <div className="flex flex-col items-center justify-center gap-2 pt-2 sm:flex-row sm:gap-3 lg:justify-start">
+              <span className="text-xs text-muted-foreground sm:text-sm">Quick contact:</span>
               <a
                 href="mailto:shrirammachak77@gmail.com"
-                className="flex items-center gap-2 px-4 py-2 bg-card rounded-full border border-border hover:border-primary transition-smooth group"
+                className="flex max-w-full items-center gap-2 rounded-full border border-border bg-card px-4 py-2 transition-smooth hover:border-primary group"
               >
                 <Mail size={16} className="text-primary" />
-                <span className="text-sm group-hover:text-primary transition-smooth">
+                <span className="break-all text-xs transition-smooth group-hover:text-primary sm:text-sm">
                   shrirammachak77@gmail.com
                 </span>
               </a>
@@ -217,7 +217,7 @@ const Hero = () => {
           </div>
 
           {/* Right — circular profile: tilt, spotlight, parallax rings, ripples, magnetic badges */}
-          <div className="relative w-full flex justify-center animate-slide-up lg:animate-float">
+          <div className="relative order-2 mt-2 flex w-full justify-center animate-slide-up lg:order-none lg:mt-0 lg:animate-float">
             <div
               ref={avatarRef}
               role="group"
@@ -227,7 +227,7 @@ const Hero = () => {
               onClick={onAvatarClick}
               onTouchMove={onAvatarTouchMove}
               onTouchEnd={onAvatarLeave}
-              className="group/profile relative z-10 aspect-square w-64 sm:w-72 md:w-80 max-w-sm cursor-pointer select-none [perspective:1100px]"
+              className="group/profile relative z-10 aspect-square w-56 max-w-[78vw] cursor-pointer select-none [perspective:1100px] sm:w-72 md:w-80"
             >
               <div
                 className="absolute -inset-12 -z-20 rounded-full bg-gradient-to-br from-primary/40 via-secondary/25 to-accent/35 blur-3xl transition-all duration-500 ease-out will-change-transform group-hover/profile:scale-110 group-hover/profile:opacity-100 animate-profile-aura"
