@@ -156,9 +156,9 @@ const Hero = () => {
             </div>
 
             <p className="text-sm sm:text-base text-muted-foreground max-w-xl mx-auto lg:mx-0 leading-relaxed">
-              Final-year Computer Science and Engineering student specializing in AI & ML,
-              dedicated to creating innovative solutions and continuously learning.
-              Blending technology with creativity to build meaningful projects.
+              Computer Science and Engineering graduate specializing in AI & ML,
+              building intelligent systems, scalable web applications, and meaningful
+              digital solutions for real-world challenges.
             </p>
 
             {/* Stats Cards */}

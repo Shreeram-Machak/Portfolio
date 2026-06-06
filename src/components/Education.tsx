@@ -8,9 +8,9 @@ const Education = () => {
       period: "2022 - 2026",
       score: "CGPA: 8.5",
       color: "primary",
-      current: true,
+      current: false,
       details:
-        "Currently pursuing a specialized Computer Science degree with a focus on Artificial Intelligence and Machine Learning, including coursework in data structures, cloud computing, and full-stack web development.",
+        "Completed a specialized Computer Science and Engineering degree with a focus on Artificial Intelligence and Machine Learning, gaining strong foundations in data structures, cloud computing, and full-stack web development.",
       link: "https://klsvdit.edu.in/",
     },
     {
@@ -189,8 +189,8 @@ const Education = () => {
             <h3 className="text-xl sm:text-2xl font-bold">Academic Excellence</h3>
           </div>
           <p className="text-center text-muted-foreground max-w-2xl mx-auto text-sm sm:text-base">
-            Consistent academic performance throughout my educational journey, specializing in 
-            Computer Science with a focus on AI and Machine Learning technologies.
+            Consistent academic performance throughout my educational journey, with a 
+            Computer Science and Engineering background focused on AI and Machine Learning technologies.
           </p>
         </div>
 

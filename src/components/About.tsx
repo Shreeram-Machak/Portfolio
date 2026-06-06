@@ -78,11 +78,15 @@ const About = () => {
 
               <div className="space-y-5 pt-5 sm:space-y-6">
                 <p className="text-sm leading-relaxed text-muted-foreground sm:text-lg">
-                  Hi, I'm <span className="text-primary font-semibold">Shreeram Machak</span>, a final-year Computer Science and Engineering student specializing in AI & ML. I build intelligent systems, scalable web apps, and polished user experiences that solve real problems.
+                  Hi, I'm <span className="text-primary font-semibold">Shreeram Machak</span>, a Computer Science and Engineering graduate with a specialization in Artificial Intelligence and Machine Learning. I develop intelligent systems, scalable web applications, and innovative software solutions that address real-world challenges.
                 </p>
 
                 <p className="text-sm leading-relaxed text-muted-foreground sm:text-lg">
-                  I bring strong fundamentals in algorithms, machine learning, and full-stack development. My focus is on delivering robust, maintainable solutions powered by AI, with clean code and thoughtful design.
+                  With a strong foundation in AI/ML, full-stack development, and software engineering, I focus on building reliable, efficient, and user-friendly applications. My goal is to create technology that combines technical excellence with meaningful impact.
+                </p>
+
+                <p className="text-sm leading-relaxed text-muted-foreground sm:text-lg">
+                  I am passionate about leveraging emerging technologies, solving complex problems, and continuously expanding my skills to deliver high-quality digital solutions.
                 </p>
 
                 <div className="grid grid-cols-2 gap-3 sm:gap-4">
