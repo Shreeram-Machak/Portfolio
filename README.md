@@ -1,7 +1,7 @@
 # Welcome to your Personal_Portfolio project
 
 ## Project info
-URL : https://portfolio-vinayk.vercel.app/
+URL : https://portfolio-shreeram.vercel.app/
 ## How can I edit this code?
 
 # 🌐 Personal Portfolio Website
